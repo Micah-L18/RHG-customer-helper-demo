@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Whiskey Row Concierge",
+    "slug": "whiskey-row-concierge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#16130F",
+    "splash": {
+      "backgroundColor": "#16130F",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#16130F" }
+    },
+    "web": { "bundler": "metro" }
+  }
+}

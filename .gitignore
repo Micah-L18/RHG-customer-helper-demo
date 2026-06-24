@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+backend/.env
+
+# SQLite database (created at runtime)
+*.db
+*.db-wal
+*.db-shm
+
+# Expo / RN
+.expo/
+frontend/web-build/
+dist/
+
+# OS / editor
+.DS_Store
+*.log
